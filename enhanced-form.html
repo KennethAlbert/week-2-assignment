@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple.jpeg">
+
+    <title>Fruits---Tasty</title>
+</head>
+<body>
+    <h1>Fruits---Tasty</h1>
+
+    <h2>Lists of Fruits</h2>
+    
+    <h3>Unordered List</h3>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+        <li>Grapes</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+        <li>Mango</li>
+        <li>Pineapple</li>
+        <li>Strawberry</li>
+        <li>Kiwi</li>
+    </ol>
+    
+    <h3>Definition List</h3>
+    <dl>
+        <dt>Apple</dt>
+        <dd>A round, red or green fruit that grows on trees.</dd>
+        <dt>Banana</dt>
+        <dd>An elongated, yellow fruit with a soft, sweet pulp.</dd>
+        <dt>Orange</dt>
+        <dd>A round citrus fruit with a tough, bright reddish-yellow rind.</dd>
+    </dl>
+
+    <hr>
+
+    <h2>Fruit Nutrition Table</h2>
+    <p>This table shows nutritional information for various fruits.</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Fruit</th>
+                <th>Calories (per 100g)</th>
+                <th>Vitamin C</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Apple</td>
+                <td>52</td>
+                <td>4.6 mg</td>
+            </tr>
+            <tr>
+                <td>Banana</td>
+                <td>89</td>
+                <td>8.7 mg</td>
+            </tr>
+            <tr>
+                <td>Orange</td>
+                <td>47</td>
+                <td>53.2 mg</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>Embedded Media</h2>
+    <p>This section showcases how to embed media content using semantic HTML5 elements.</p>
+    <p>An image of an apple:</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPz4SJQLHMWbZlwfkx5G_mkCr0FmWSC5MDuA&s" alt="A red apple" width="200" height="200">
+    <p>An audio clip saying "Hello there!":</p>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <p>A video clip of a apple-fruit falling :</p>
+    <video width="320" height="240" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <hr>
+
+    <h2>User Registration Form</h2>
+    <p>Please fill out this form to register. All fields are required unless otherwise noted.</p>
+    <form action="/register" method="post">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required minlength="4">
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+            <label for="password">Password (at least 8 characters):</label>
+            <input type="password" id="password" name="password" required minlength="8">
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+            <label for="phone">Phone Number (e.g., 123-456-7890):</label>
+            <input 
+                type="tel" 
+                id="phone" 
+                name="phone" 
+                pattern="[0-9]{10}" 
+                placeholder="0711111111" 
+                required>
+            <br><br>
+            <label for="country">Country:</label>
+            <select id="country" name="country" required>
+                <option value="">--Please choose an option--</option>
+                <option value="Kenya">Kenya</option>
+                <option value="Nigeria">Nigeria</option>
+                <option value="Ethiopia">Ethiopia</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+            <label for="age">Age (18-99):</label>
+            <input type="number" id="age" name="age" min="18" max="99" required>
+        </fieldset>
+
+        <button type="submit">Register</button>
+    </form>
+    
+</body>
+</html>
